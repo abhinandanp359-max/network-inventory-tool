@@ -1,0 +1,16 @@
+[
+  {
+    "host": "google.com",
+    "reachable": true,
+    "services": [
+      {
+        "port": 80,
+        "service": "HTTP"
+      },
+      {
+        "port": 443,
+        "service": "HTTPS"
+      }
+    ]
+  }
+]

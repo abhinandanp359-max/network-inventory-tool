@@ -1,0 +1,7 @@
+[
+  {
+    "host": "invalid-host-name-123",
+    "reachable": false,
+    "services": []
+  }
+]
